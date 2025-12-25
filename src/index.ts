@@ -1,5 +1,5 @@
 /**
- * @zos/desktop - zOS Desktop Environment
+ * @z-os/desktop - zOS Desktop Environment
  *
  * A macOS-like web operating system built with React.
  */

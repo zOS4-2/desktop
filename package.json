@@ -1,5 +1,5 @@
 {
-  "name": "@zos/desktop",
+  "name": "@z-os/desktop",
   "version": "1.0.0",
   "description": "zOS Desktop - A macOS-like web operating system",
   "main": "dist/index.js",
@@ -24,9 +24,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@zos/sdk": "^1.0.0",
-    "@zos/ui": "^1.0.0",
-    "@zos/apps": "^1.0.0",
+    "@z-os/sdk": "^1.0.0",
+    "@z-os/ui": "^1.0.0",
+    "@z-os/apps": "^1.0.0",
     "@hanzo/ui": "^1.0.0",
     "next": "^14.0.0",
     "react": "^18.2.0",
