@@ -1,0 +1,63 @@
+{
+  "name": "@zos/desktop",
+  "version": "1.0.0",
+  "description": "zOS Desktop - A macOS-like web operating system",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@zos/sdk": "^1.0.0",
+    "@zos/ui": "^1.0.0",
+    "@zos/apps": "^1.0.0",
+    "@hanzo/ui": "^1.0.0",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.300.0",
+    "tailwindcss": "^3.4.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0"
+  },
+  "keywords": [
+    "zos",
+    "desktop",
+    "macos",
+    "web-os",
+    "hanzo"
+  ],
+  "author": "Hanzo AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zOS4-2/desktop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zOS4-2/desktop/issues"
+  },
+  "homepage": "https://github.com/zOS4-2/desktop#readme"
+}
